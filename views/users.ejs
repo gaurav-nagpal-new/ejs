@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Data</title>
+  </head>
+  <body>
+    <h1 style="color: red">User Data:</h1>
+
+    <ol type="A">
+      <% userData.forEach(user => { %>
+      <li>
+        <b>UserName: </b><%=user.UserName %> <br /><b>UserID: </b><%=user.UserID
+        %>
+      </li>
+      <hr />
+      <% }); %>
+    </ol>
+  </body>
+</html>
